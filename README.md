@@ -2,7 +2,7 @@
 iam-sahil@github:~$ ./welcome.sh
 ```
 
-<img align="left" src="https://github.com/iam-sahil/iam-sahil/blob/main/hi.jpg" alt="Hi" width="320"/>
+<img align="left" src="https://github.com/iam-sahil/iam-sahil/blob/main/hi.jpg" alt="Hi" width="270"/>
 
 ```
 iam-sahil@github:~$ ./aboutme.sh
